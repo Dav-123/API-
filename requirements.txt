@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+strawberry-graphql
+pydantic
+passlib[argon2]
+python-multipart
+redis
+grpcio
+grpcio-tools
+grpcio-reflection
+py-paseto
+slowapi

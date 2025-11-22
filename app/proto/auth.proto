@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package auth;
+
+service AuthService {
+  rpc Login (LoginRequest) returns (LoginResponse);
+  rpc Me (TokenRequest) returns (User);
+  rpc Refresh (RefreshRequest) returns (LoginResponse);
+}
+
+message LoginRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message LoginResponse {
+  string access_token = 1;
+}
+
+message TokenRequest {
+  string access_token = 1;
+}
+
+message RefreshRequest {
+  string refresh_token = 1;
+}
+
+message User {
+  string username = 1;
+  bool premium = 2;
+}
